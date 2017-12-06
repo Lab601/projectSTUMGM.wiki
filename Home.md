@@ -1,0 +1,3 @@
+Welcome to the projectSTUMGM wiki!
+此项目是嘉应学院计算机学院《软件项目管理》课程第**项目小组的演示工程。
+本项目……
